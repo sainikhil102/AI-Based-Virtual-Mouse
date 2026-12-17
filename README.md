@@ -80,14 +80,11 @@ AI_Virtual_Mouse/
 ├── mouse_controller.py      # PyAutoGUI control, adaptive smoothing, global key monitor
 ├── gui.py                   # CustomTkinter dashboard, settings, how-to-use views
 ├── requirements.txt         # Python package dependencies
-├── README.md                # Full documentation
 │
-├── assets/
-│   ├── icons/               # App logo PNG & ICO
-│   ├── images/              # Illustrated gesture cards
-│   └── models/              # MediaPipe hand_landmarker.task model
-│
-└── screenshots/             # Application screenshots
+└── assets/
+    ├── icons/               # App logo PNG & ICO
+    ├── images/              # Illustrated gesture cards
+    └── models/              # MediaPipe hand_landmarker.task model
 ```
 
 ---
@@ -121,9 +118,10 @@ AI_Virtual_Mouse/
 ## 9. Installation Instructions
 
 1. Ensure **Python 3.12** is installed on Windows 10 or Windows 11.
-2. Navigate to the project folder:
+2. Clone the repository and open the project folder:
    ```powershell
-   cd d:\virtual_mouse\AI_Virtual_Mouse
+   git clone https://github.com/sainikhil102/AI-Based-Virtual-Mouse.git
+   cd AI-Based-Virtual-Mouse/AI_Virtual_Mouse
    ```
 3. *(Optional)* Create and activate a virtual environment:
    ```powershell
